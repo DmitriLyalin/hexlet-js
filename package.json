@@ -1,4 +1,12 @@
 {
+"name" : "getLast",
+"type" : "module",
+"version" : "1.0.0",
+"description" : "",
+"main" : "src/index.js"
+},
+
+{
   "type": "module",
   "dependencies": {
     "lodash": "^4.17.23"
